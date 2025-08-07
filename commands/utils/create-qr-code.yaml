@@ -1,0 +1,5 @@
+name: Utils – Create QR code
+command: echo "{{input:text}}" | qrencode -t UTF8
+description: Creates a QR code in terminal from input text.
+tags: [utils, qr, code, generate]
+shell: zsh

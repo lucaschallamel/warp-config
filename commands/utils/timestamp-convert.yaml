@@ -1,0 +1,5 @@
+name: Utils – Convert timestamp to date
+command: date -r {{input:timestamp}}
+description: Converts Unix timestamp to human-readable date format.
+tags: [utils, timestamp, date, convert]
+shell: zsh

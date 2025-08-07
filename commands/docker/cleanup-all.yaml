@@ -1,0 +1,5 @@
+name: Docker – Cleanup all
+command: docker system prune -a --volumes -f
+description: Removes all unused containers, networks, images, and volumes.
+tags: [docker, cleanup]
+shell: zsh

@@ -1,0 +1,5 @@
+name: Comm – Send notification
+command: osascript -e 'display notification "{{input:message}}" with title "{{input:title:Terminal Notification}}"'
+description: Sends a macOS notification with custom title and message.
+tags: [communication, notification, macos]
+shell: zsh

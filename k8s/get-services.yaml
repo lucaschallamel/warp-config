@@ -1,0 +1,4 @@
+name: K8s – Get services in {{namespace}}
+command: kubectl get services -n {{namespace}} -o {{output_format}}
+description: List all services in a namespace with specified output format (wide, yaml, json, etc.).
+tags: [kubernetes, services, networking]

@@ -1,0 +1,4 @@
+name: Docker – Build {{image_name}} with tag {{tag}}
+command: docker build -t {{image_name}}:{{tag}} {{dockerfile_path}}
+description: Build a Docker image from a Dockerfile with custom name and tag.
+tags: [docker, build, image]

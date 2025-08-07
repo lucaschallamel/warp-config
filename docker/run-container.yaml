@@ -1,0 +1,4 @@
+name: Docker – Run {{image}} container on port {{port}}
+command: docker run -d -p {{port}}:{{container_port}} --name {{container_name}} {{image}}:{{tag}}
+description: Run a Docker container with port mapping and custom name.
+tags: [docker, container, run]

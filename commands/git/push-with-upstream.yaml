@@ -1,0 +1,7 @@
+name: Git – Push with upstream
+command: git push --set-upstream origin $(git rev-parse --abbrev-ref HEAD)
+description: Pushes current branch and sets up tracking with remote origin.
+tags: [git, push, upstream]
+shell: zsh
+env:
+  GIT_PAGER: cat

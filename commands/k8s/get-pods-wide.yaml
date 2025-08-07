@@ -1,0 +1,5 @@
+name: K8s – Get pods with details
+command: kubectl get pods -o wide --all-namespaces
+description: Shows all pods across all namespaces with detailed information.
+tags: [k8s, kubectl, pods]
+shell: zsh

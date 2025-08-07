@@ -1,0 +1,5 @@
+name: File – Create project structure
+command: mkdir -p {{input:project_name}}/{src,docs,tests,config,.github/workflows} && cd {{input:project_name}} && touch README.md .gitignore
+description: Creates a standard project directory structure with common folders.
+tags: [file, project, structure, mkdir]
+shell: zsh

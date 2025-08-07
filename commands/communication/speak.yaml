@@ -1,0 +1,5 @@
+name: Comm – Text to speech
+command: say "{{input:text}}"
+description: Uses macOS text-to-speech to speak the provided text.
+tags: [communication, speech, tts, macos]
+shell: zsh

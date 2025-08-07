@@ -1,0 +1,4 @@
+name: K8s – Get deployments in {{namespace}} with {{output_format}} format
+command: kubectl get deployments -n {{namespace}} -o {{output_format}}
+description: List all deployments in a namespace with customizable output format.
+tags: [kubernetes, deployments, status]

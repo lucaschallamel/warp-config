@@ -1,0 +1,8 @@
+name: Dev – Run project tests
+command: npm test
+description: Runs tests for the current project from its root directory.
+tags: [dev, test, npm]
+shell: zsh
+cwd: "{{input:project_root:$PWD}}"
+env:
+  NODE_ENV: test

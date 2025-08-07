@@ -1,0 +1,5 @@
+name: Git – Show commit graph
+command: git log --oneline --graph --decorate -10
+description: Shows the last 10 commits with a visual graph representation.
+tags: [git, history]
+shell: zsh

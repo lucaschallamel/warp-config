@@ -1,0 +1,5 @@
+name: System – Show disk usage
+command: du -h -d 1 | sort -hr
+description: Shows disk usage for all directories in current location, sorted by size.
+tags: [system, disk, usage]
+shell: zsh

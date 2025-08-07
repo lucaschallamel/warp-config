@@ -1,0 +1,5 @@
+name: Docker – System usage
+command: docker system df
+description: Shows Docker disk usage including containers, images, and volumes.
+tags: [docker, system, info]
+shell: zsh

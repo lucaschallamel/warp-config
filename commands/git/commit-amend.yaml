@@ -1,0 +1,5 @@
+name: Git – Amend last commit
+command: git commit --amend --no-edit
+description: Quickly amends the most recent commit without opening the editor.
+tags: [git]
+shell: zsh

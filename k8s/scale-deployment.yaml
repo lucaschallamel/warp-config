@@ -1,0 +1,4 @@
+name: K8s – Scale {{deployment_name}} to {{replicas}} replicas
+command: kubectl scale deployment {{deployment_name}} --replicas={{replicas}} -n {{namespace}}
+description: Scale a deployment to the specified number of replicas in a given namespace.
+tags: [kubernetes, scaling, deployments]

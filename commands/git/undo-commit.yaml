@@ -1,0 +1,5 @@
+name: Git – Undo last commit (keep changes)
+command: git reset --soft HEAD~1
+description: Undoes the last commit but keeps all changes staged.
+tags: [git, undo]
+shell: zsh

@@ -1,0 +1,39 @@
+---
+extends: default
+
+rules:
+  # Warp YAML files often have long lines for commands
+  line-length:
+    max: 120
+    level: warning
+  
+  # Allow comments to be more flexible
+  comments:
+    min-spaces-from-content: 1
+  
+  # Allow empty lines in sequences
+  empty-lines:
+    max: 2
+    max-start: 1
+    max-end: 1
+  
+  # Be flexible with indentation
+  indentation:
+    spaces: 2
+    indent-sequences: true
+    check-multi-line-strings: false
+  
+  # Allow key duplicates (sometimes needed in Warp commands)
+  key-duplicates: disable
+  
+  # Allow quoted strings
+  quoted-strings: disable
+  
+  # Allow truthy values
+  truthy: disable
+
+ignore: |
+  .git/
+  node_modules/
+  *.tmp
+  *.log

@@ -1,0 +1,5 @@
+name: K8s – Debug failing pods
+command: kubectl get pods --field-selector=status.phase!=Running --all-namespaces -o wide && echo "\n--- Describing non-running pods ---\n" && kubectl get pods --field-selector=status.phase!=Running --all-namespaces -o jsonpath='{range .items[*]}{.metadata.namespace}{" "}{.metadata.name}{"\n"}{end}' | xargs -l kubectl describe pod -n
+description: Shows and describes all non-running pods for debugging.
+tags: [k8s, kubectl, debug, pods]
+shell: zsh

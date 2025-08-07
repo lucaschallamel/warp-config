@@ -1,0 +1,5 @@
+name: File – Find large files
+command: find . -type f -size +{{input:size:100M}} -exec ls -lh {} \; | awk '{print $9 ": " $5}' | sort -k2 -hr
+description: Finds files larger than specified size (default 100M) and sorts by size.
+tags: [file, find, size]
+shell: zsh

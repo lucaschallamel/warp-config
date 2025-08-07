@@ -1,0 +1,5 @@
+name: Web – Test website responsiveness
+command: curl -H "User-Agent: {{input:user_agent:Mozilla/5.0 (iPhone; CPU iPhone OS 14_7_1 like Mac OS X)}}" -I "{{input:url}}"
+description: Tests website response with different user agents for responsiveness.
+tags: [web, curl, responsive, test]
+shell: zsh

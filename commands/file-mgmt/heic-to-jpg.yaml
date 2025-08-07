@@ -1,0 +1,5 @@
+name: File – Convert HEIC to JPG
+command: for file in *.HEIC; do sips -s format jpeg "$file" --out "${file%.*}.jpg"; done
+description: Converts all HEIC files in current directory to JPG format.
+tags: [file, convert, image, heic, jpg]
+shell: zsh

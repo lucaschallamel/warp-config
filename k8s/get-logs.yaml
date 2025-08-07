@@ -1,0 +1,4 @@
+name: K8s – Get logs from {{pod_name}} in {{namespace}}
+command: kubectl logs {{pod_name}} -n {{namespace}} --tail={{lines}}
+description: Retrieve logs from a specific pod with configurable number of lines.
+tags: [kubernetes, logs, debug]

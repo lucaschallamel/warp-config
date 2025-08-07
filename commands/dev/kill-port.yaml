@@ -1,0 +1,5 @@
+name: Dev – Kill process on port
+command: lsof -ti:{{input:port}} | xargs kill -9
+description: Finds and kills the process running on the specified port.
+tags: [dev, process, port]
+shell: zsh

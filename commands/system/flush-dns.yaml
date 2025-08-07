@@ -1,0 +1,5 @@
+name: System – Flush DNS cache
+command: sudo dscacheutil -flushcache && sudo killall -HUP mDNSResponder
+description: Flushes the DNS cache on macOS to resolve network issues.
+tags: [system, dns, network]
+shell: zsh

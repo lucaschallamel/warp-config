@@ -1,0 +1,4 @@
+name: K8s – Exec into {{pod_name}} with {{shell}}
+command: kubectl exec -it {{pod_name}} -n {{namespace}} -- {{shell}}
+description: Execute an interactive shell session in a running pod.
+tags: [kubernetes, debug, exec, shell]

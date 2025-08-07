@@ -1,0 +1,5 @@
+name: Docker – Run interactive container
+command: docker run -it --rm {{input:image_name}} {{input:command:/bin/bash}}
+description: Runs a container interactively and removes it when done.
+tags: [docker, run, interactive]
+shell: zsh

@@ -1,0 +1,5 @@
+name: System – Resource monitor
+command: echo "=== CPU ===" && top -l 1 -s 0 | grep "CPU usage" && echo "\n=== Memory ===" && top -l 1 -s 0 | grep "PhysMem" && echo "\n=== Disk ===" && df -h /
+description: Shows current CPU, memory, and disk usage in a concise format.
+tags: [system, monitor, resources]
+shell: zsh

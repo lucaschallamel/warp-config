@@ -1,0 +1,5 @@
+name: Dev – Start HTTP server
+command: python3 -m http.server {{input:port:8000}}
+description: Starts a simple HTTP server on the specified port (default 8000).
+tags: [dev, server, python]
+shell: zsh

@@ -1,0 +1,4 @@
+name: K8s – Get pods in {{namespace}}
+command: kubectl get pods -n {{namespace}}
+description: List all pods in a chosen namespace.
+tags: [kubernetes, pods]

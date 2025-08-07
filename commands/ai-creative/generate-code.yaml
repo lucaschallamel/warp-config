@@ -1,0 +1,5 @@
+name: AI – Generate code with prompt
+command: echo "{{input:prompt}}" | claude --model=claude-3-sonnet --code
+description: Uses Claude to generate code based on a specific prompt.
+tags: [ai, claude, generate, code]
+shell: zsh

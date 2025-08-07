@@ -1,0 +1,4 @@
+name: K8s – Port forward {{service_name}} from {{remote_port}} to {{local_port}}
+command: kubectl port-forward service/{{service_name}} {{local_port}}:{{remote_port}} -n {{namespace}}
+description: Forward a local port to a service running in the cluster.
+tags: [kubernetes, networking, port-forward]

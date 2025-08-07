@@ -1,0 +1,6 @@
+name: AI – Start Claude Code session
+command: claude
+description: Starts a new Claude Code session in the current directory.
+tags: [ai, claude, code]
+shell: zsh
+cwd: "{{input:project_directory:$PWD}}"

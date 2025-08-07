@@ -1,0 +1,5 @@
+name: Dev – Initialize Node.js project
+command: npm init -y && npm install
+description: Initializes a new Node.js project with default settings.
+tags: [dev, nodejs, npm]
+shell: zsh

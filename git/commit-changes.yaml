@@ -1,0 +1,4 @@
+name: Git – Commit {{change_type}}: {{message}}
+command: git add . && git commit -m "{{change_type}}: {{message}}"
+description: Stage all changes and commit with a formatted commit message.
+tags: [git, commit, stage]

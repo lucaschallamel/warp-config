@@ -1,0 +1,4 @@
+name: K8s – Describe pod {{pod_name}} in {{namespace}}
+command: kubectl describe pod {{pod_name}} -n {{namespace}}
+description: Get detailed information about a specific pod in a namespace.
+tags: [kubernetes, pods, debug]

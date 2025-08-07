@@ -1,0 +1,5 @@
+name: Git – Sync and clean branches
+command: git fetch --prune && git branch --merged | grep -v "\*\|main\|master\|develop" | xargs -n 1 git branch -d
+description: Fetches latest changes and removes merged branches.
+tags: [git, cleanup, sync]
+shell: zsh

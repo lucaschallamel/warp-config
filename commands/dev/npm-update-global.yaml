@@ -1,0 +1,5 @@
+name: Dev – Update global npm packages
+command: npm update -g
+description: Updates all globally installed npm packages to their latest versions.
+tags: [dev, npm, update]
+shell: zsh

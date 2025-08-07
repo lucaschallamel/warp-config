@@ -1,0 +1,5 @@
+name: Git – Create and switch to new branch
+command: git checkout -b "{{input:branch_name}}"
+description: Creates a new branch and switches to it.
+tags: [git, branch]
+shell: zsh

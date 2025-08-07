@@ -1,0 +1,8 @@
+name: System – Update everything
+command: brew update && brew upgrade && mamba update --all -y && npm update -g
+description: Updates Homebrew, Conda packages, and global npm packages.
+tags: [system, update, maintenance]
+shell: zsh
+env:
+  HOMEBREW_NO_AUTO_UPDATE: "1"
+  CONDA_ALWAYS_YES: "true"

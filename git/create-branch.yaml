@@ -1,0 +1,4 @@
+name: Git – Create and push branch {{branch_name}}
+command: git checkout -b {{branch_name}} && git push -u origin {{branch_name}}
+description: Create a new Git branch from current branch and push to remote.
+tags: [git, branch, push]

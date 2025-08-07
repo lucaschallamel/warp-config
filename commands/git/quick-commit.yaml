@@ -1,0 +1,5 @@
+name: Git – Quick commit with message
+command: git add . && git commit -m "{{input:commit_message}}"
+description: Stages all changes and commits with a custom message.
+tags: [git]
+shell: zsh
